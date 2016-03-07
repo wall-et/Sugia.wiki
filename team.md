@@ -23,6 +23,6 @@ Sugia Inc
 0. C
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/wall-et/OPNetpeople?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+We discuss development at our [gitter channel](https://gitter.im/wall-et/OPNetpeople)
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
